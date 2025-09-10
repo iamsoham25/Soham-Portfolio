@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Soham Thoke — Portfolio</title>
+  <link href="style.css" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#education">Education</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section id="about" class="hero">
+    <h1>Soham Thoke</h1>
+    <p>Satara, Maharashtra · B.Tech CSE Student</p>
+    <a href="soham_s_Resume.pdf" class="btn" download>Download CV</a>
+  </section>
+
+  <section id="education">
+    <h2>Education</h2>
+    <p><strong>Yashoda Technical Campus</strong>, Satara (2022–2026) — B.Tech CSE — CGPA: 6.60</p>
+    <p><strong>Chandrakant Vasantraodada Patil Mahavidyalay</strong>, Satararoad (2021–2022) — HSC PCM — 62%</p>
+    <p><strong>Ranjeet Kaur Gadhokh Khalsa Maharashtra Vidyalaya</strong>, Atit (2019–2020) — SSC — 94.80%</p>
+  </section>
+
+  <section id="skills">
+    <h2>Technical Skills</h2>
+    <p><strong>Languages:</strong> C, Java, HTML, CSS, Python (Pandas, NumPy, Scikit-learn, Streamlit), SQL</p>
+    <p><strong>Core Subjects:</strong> Operating Systems, Computer Networks, Machine Learning, Database Management Systems, Data Structures & Algorithms</p>
+    <p><strong>Developer Tools:</strong> VS Code, Anaconda, Git, GitHub</p>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="projects">
+      <div class="proj">
+        <h3>Understanding Her Cycle</h3>
+        <p>Educational site with chatbot (Gemini API), responsive UI, and dark mode.</p>
+        <a href="https://understanding-her-cycle.vercel.app/" target="_blank">Live</a>
+      </div>
+      <div class="proj">
+        <h3>Car Price Prediction Using Machine Learning</h3>
+        <p>ML model with Multiple Linear Regression, built using Python and Streamlit.</p>
+        <a href="https://iamsoham25-carpriceprediction-app-5tludw.streamlit.app/" target="_blank">Live</a>
+      </div>
+      <div class="proj">
+        <h3>Prompt-Based Movie Recommender</h3>
+        <p>TMDB API integration with prompt-driven personalized recommendations.</p>
+        <a href="https://movie-recommendation-system-nine-beige.vercel.app/" target="_blank">Live</a>
+      </div>
+      <div class="proj">
+        <h3>Cake Shop Website</h3>
+        <p>Responsive storefront website built with HTML & CSS.</p>
+        <a href="https://cake-shop-website-82zp.vercel.app/" target="_blank">Live</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <p>📧 <a href="mailto:sohamthoke@gmail.com">sohamthoke@gmail.com</a></p>
+    <p>📱 +91 82756 60921</p>
+    <p><a href="https://github.com/soham25" target="_blank">GitHub</a> | 
+       <a href="https://www.linkedin.com/in/soham-t/" target="_blank">LinkedIn</a> | 
+       <a href="https://www.hackerrank.com/soham-25" target="_blank">HackerRank</a></p>
+    <form id="contactForm">
+      <input type="text" name="name" placeholder="Your Name" required />
+      <textarea name="message" rows="4" placeholder="Your Message" required></textarea>
+      <button type="submit" class="btn">Send</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>© <span id="year"></span> Soham Thoke — Built with curiosity.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

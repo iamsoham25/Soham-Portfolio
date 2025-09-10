@@ -1,0 +1,12 @@
+body { font-family: 'Poppins', sans-serif; margin:0; line-height:1.6; scroll-behavior: smooth; }
+header { position:fixed; top:0; width:100%; background:#fff; padding:1rem; display:flex; justify-content:center; z-index:1000; }
+nav a { margin:0 1rem; text-decoration:none; color:#333; font-weight:600; }
+nav a:hover { color:#6d28d9; }
+section { padding:100px 1rem 60px; max-width:900px; margin:auto; }
+.hero { text-align:center; padding-top:150px; }
+.hero h1 { font-size:2.5rem; margin-bottom:0.5rem; background:linear-gradient(90deg,#6366f1,#8b5cf6); -webkit-background-clip:text; color:transparent; }
+.btn { display:inline-block; padding:0.6rem 1.2rem; background:linear-gradient(90deg,#6366f1,#8b5cf6); color:white; border-radius:25px; text-decoration:none; }
+.btn:hover { opacity:0.85; }
+.projects .proj { margin-bottom:1rem; }
+form input, form textarea { width:100%; padding:0.5rem; margin-bottom:0.8rem; border:1px solid #ccc; border-radius:5px; }
+footer { text-align:center; padding:2rem; color:#888; font-size:0.9rem; }
